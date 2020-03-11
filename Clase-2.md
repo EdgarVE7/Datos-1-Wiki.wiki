@@ -47,25 +47,25 @@ Define attributes & behavior of a set of objects interacting between each other 
 * Polymorphism
 
 Abstraction
-*Representation/Interpretation
-*Non accurate representation of reality
-*Omit details to allow handling of complexity of problems
-*Focus on what's important
-*Abstraction allows us to define objects that represent abstract concepts, perform a specific task, change its state and communicate with other objects
+* Representation/Interpretation
+* Non accurate representation of reality
+* Omit details to allow handling of complexity of problems
+* Focus on what's important
+* Abstraction allows us to define objects that represent abstract concepts, perform a specific task, change its state and communicate with other objects
 
 Encapsulation
-*Wraps attributes and behavior (Operations/methods) into objects
-*Single entity contains attributes & behavior (Operations/methods)
-*Attributes and objects can be a block of memory
-*Objects can have property of information hiding
-*Objects hide implementation details from other objects
-*Interactions between objects must have a well defined interface
+* Wraps attributes and behavior (Operations/methods) into objects
+* Single entity contains attributes & behavior (Operations/methods)
+* Attributes and objects can be a block of memory
+* Objects can have property of information hiding
+* Objects hide implementation details from other objects
+* Interactions between objects must have a well defined interface
 
 Class
-*Like a mold (cupcake mold)
-*Defines how a cupcake will look
-*A blueprint to instantiate new objects based on it
-*Class has attributes and methods (Car class has attributes like top speed or max fuel capacity (integers),
-*An attribute is a variable linked to an object
+* Like a mold (cupcake mold)
+* Defines how a cupcake will look
+* A blueprint to instantiate new objects based on it
+* Class has attributes and methods (Car class has attributes like top speed or max fuel capacity (integers),
+* An attribute is a variable linked to an object
 
 
