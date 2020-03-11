@@ -25,3 +25,28 @@ View
 * Request information from the model that it uses to generate an output representation to the user
 * For example a view in a web application is an HTML file that the user interacts with.
 
+
+
+**Abstract Data Type**
+
+**ADTS ARE NOT AN OBJECT ORIENTED CONCEPT**
+
+* Key concept to understand data structures
+* Set of objects together with a set of operations
+* Data types are integers, binary, doubles
+* ADT types are Lists, Queues, Sets, Graphs
+* Like any other data type ADTs have operations associated > Add, remove, contains
+
+How can we implement ADT in Java
+* Classes can be used since they allow the hiding of implementation details
+* Doing operations on the ADTS is just calling methods of the class
+* ADTs are mathematical abstractions
+* ADT can be same as interface or a class with some characteristics
+
+Which Operations should be inside an ADT
+* Design decision of programming
+* When implementing an ADT be careful of not exposing implementation details.
+
+Arrays
+* They are objects to a very limited extent
+* There is no keyword with which all arrays are declared
