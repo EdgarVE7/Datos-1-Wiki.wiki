@@ -16,35 +16,35 @@ Programming Paradigm
 * Way of building structure & elements of programs
 
 Programacion Imperativo
-*Estructura y modulo
-*Determinar que datos son requeridos para x calculo. Asociar estos a direccion de memoria
-*Secuencia de transformaciones a los datos para poder llegar al resultado
-*Variables son celdas de memoria (datos/referencias), pueden ser modificadas y representan el estado del programa
+* Estructura y modulo
+* Determinar que datos son requeridos para x calculo. Asociar estos a direccion de memoria
+* Secuencia de transformaciones a los datos para poder llegar al resultado
+* Variables son celdas de memoria (datos/referencias), pueden ser modificadas y representan el estado del programa
 Structures,step & commands
 
 Functional Paradigm
-*Scheme,Lisp,F# language 
-*Bases de matematica y teoria de funciones
+* Scheme,Lisp,F# language 
+* Bases de matematica y teoria de funciones
 
 Logic Paradigm
-*Axioms, inference rules, queries
-*Prolog -> language
+* Axioms, inference rules, queries
+* Prolog -> language
 
 Object Oriented Paradigm
-*Everything is modelef with objects
-*Java, C++
+* Everything is modelef with objects
+* Java, C++
 
 Define attributes & behavior of a set of objects interacting between each other to solve a problem
 
 **OOP**
-*Abstraction
-*Encapsulation
-*Classes
-*Attributes
-*Method
-*Instance
-*Inheritance
-*Polymorphism
+* Abstraction
+* Encapsulation
+* Classes
+* Attributes
+* Method
+* Instance
+* Inheritance
+* Polymorphism
 
 Abstraction
 *Representation/Interpretation
