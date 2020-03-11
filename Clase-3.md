@@ -2,8 +2,8 @@
 
 Methods
 *Methods, operations that make change to the attributes of the objects.
-Methods define interfaces of objects. Ex, pedal of a car is part of interface
-Methods are messages sent to an specific object*
+*Methods define interfaces of objects. Ex, pedal of a car is part of interface
+*Methods are messages sent to an specific object
 
 Instance
 *After mold is defined comes the baking, chocolate or vanilla.
